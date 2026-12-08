@@ -735,6 +735,58 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_INTROSEQ_OPENING" ID="{27E436C0-6B96-44D8-9562-84548191275B}">
+					<ChildrenList>
+						<Action Name="" ID="{AC5C2983-3110-4CEB-B7AD-F1447E5E275A}" ShortID="485279871">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="INTROSEQ_OPENING" ID="{DCD0FD07-2D90-4EA9-B9AD-F716357196D1}" WorkUnitID="{90D952FB-C720-4B00-8ADF-CE167B473814}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_INTROSEQ_CLOSING" ID="{3B4DA784-BDFC-4B03-9440-B40382E191FB}">
+					<ChildrenList>
+						<Action Name="" ID="{D3926B52-77D8-4CD9-943D-644F538B37CE}" ShortID="294595834">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="INTROSEQ_CLOSING" ID="{18BE7E67-AE56-4D4A-A4C3-521A8CE509BA}" WorkUnitID="{8E548F8F-47E6-4491-B12B-227D3B4BF45C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_INTROSEQ_OPENING" ID="{D32A449A-5204-4B6C-AF9B-195ABAF34F71}">
+					<ChildrenList>
+						<Action Name="" ID="{B69E6E8A-8430-4017-9445-AA6584F68996}" ShortID="17894667">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="4"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="INTROSEQ_OPENING" ID="{DCD0FD07-2D90-4EA9-B9AD-F716357196D1}" WorkUnitID="{90D952FB-C720-4B00-8ADF-CE167B473814}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_INTROSEQ_CLOSING" ID="{775DAF07-1C21-4BC4-AA83-F6BB92862BDD}">
+					<ChildrenList>
+						<Action Name="" ID="{1E8C7EA9-18C8-4A6E-9A0C-A58D0C2BB454}" ShortID="245465464">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="4"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="INTROSEQ_CLOSING" ID="{18BE7E67-AE56-4D4A-A4C3-521A8CE509BA}" WorkUnitID="{8E548F8F-47E6-4491-B12B-227D3B4BF45C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

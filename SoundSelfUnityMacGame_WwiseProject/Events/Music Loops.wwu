@@ -247,6 +247,20 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Set_InteractiveMusicMode_MusicLoops" ID="{2BDF4242-444C-444A-BE6B-B8266FC2CB9C}">
+					<ChildrenList>
+						<Action Name="" ID="{3B4B4D48-6221-4499-B4AF-7F007BF8309F}" ShortID="279091691">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="23"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MusicLoops" ID="{5F81887F-FB67-4568-BD49-08F059BE5EF0}" WorkUnitID="{F25E0BA7-C696-48E5-8BCE-779E710A3892}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

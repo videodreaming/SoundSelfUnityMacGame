@@ -3843,6 +3843,13 @@
 					</ObjectLists>
 				</MusicSwitchContainer>
 				<MusicSwitchContainer Name="MusicLoops_Switch" ID="{F1879E65-B8BD-4A19-B4B6-17E0D039C2C4}" ShortID="569254589">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-1</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0EA5337C-1FF6-4D4D-B49A-BA33501FCAEF}"/>
@@ -3944,6 +3951,7 @@
 											<ChildrenList>
 												<MusicTransition Name="Transition" ID="{D263A22F-3991-4524-89CD-499F8D45C296}">
 													<PropertyList>
+														<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 														<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
 														<Property Name="ExitSourceAt" Type="int16" Value="0"/>
 														<Property Name="PlaySourcePostExit" Type="bool" Value="False"/>
@@ -4302,7 +4310,7 @@
 										</Property>
 										<Property Name="Volume" Type="Real64">
 											<ValueList>
-												<Value>1</Value>
+												<Value>-1</Value>
 											</ValueList>
 										</Property>
 									</PropertyList>
@@ -4410,7 +4418,7 @@
 																							<PropertyList>
 																								<Property Name="BeginTrimOffset" Type="Real64" Value="6709.4308079828"/>
 																								<Property Name="EndTrimOffset" Type="Real64" Value="150709.430807983"/>
-																								<Property Name="FadeInDuration" Type="Real64" Value="2092.58212080537"/>
+																								<Property Name="FadeInDuration" Type="Real64" Value="941.661954362421"/>
 																								<Property Name="FadeOutDuration" Type="Real64" Value="77146.4933729873"/>
 																								<Property Name="PlayAt" Type="Real64" Value="-6709.4308079828"/>
 																							</PropertyList>
@@ -4464,6 +4472,36 @@
 																												<XPos>6.70943</XPos>
 																												<YPos>0</YPos>
 																												<Flags>5</Flags>
+																											</Point>
+																											<Point>
+																												<XPos>15.9167921395264</XPos>
+																												<YPos>0</YPos>
+																												<Flags>0</Flags>
+																											</Point>
+																											<Point>
+																												<XPos>23.47998</XPos>
+																												<YPos>-0.26914</YPos>
+																												<Flags>0</Flags>
+																											</Point>
+																											<Point>
+																												<XPos>28.57691</XPos>
+																												<YPos>-0.2237</YPos>
+																												<Flags>0</Flags>
+																											</Point>
+																											<Point>
+																												<XPos>40.2505328014631</XPos>
+																												<YPos>-0.245396847132312</YPos>
+																												<Flags>0</Flags>
+																											</Point>
+																											<Point>
+																												<XPos>43.5388761341572</XPos>
+																												<YPos>-0.237990405207518</YPos>
+																												<Flags>0</Flags>
+																											</Point>
+																											<Point>
+																												<XPos>53.89716</XPos>
+																												<YPos>-0.31482</YPos>
+																												<Flags>0</Flags>
 																											</Point>
 																											<Point>
 																												<XPos>150.70943</XPos>

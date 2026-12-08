@@ -11,6 +11,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	410054881	Play_SIGH_QUERY_SEQUENCE_2			\Default Work Unit\Play_SIGH_QUERY_SEQUENCE_2	
 	452547817	Stop_All			\Default Work Unit\Stop_All	
 	530138156	Play_ASCENDING_CLOSING			\Default Work Unit\Play_ASCENDING_CLOSING	
+	532150365	Play_VO_testRepair_succeed_Lorna			\VO\Play_VO_testRepair_succeed_Lorna	
 	603425291	Play_sfx_SoundSeed_BreathCycleWind			\SFX\Play_sfx_SoundSeed_BreathCycleWind	
 	674892661	Stop_sfx_SoundSeed_BreathCycleWind			\SFX\Stop_sfx_SoundSeed_BreathCycleWind	
 	767717232	Stop_AVS_SineGenerators_REFERENCE			\AVS System\Stop_AVS_SineGenerators_REFERENCE	
@@ -21,10 +22,12 @@ Event	ID	Name			Wwise Object Path	Notes
 	828034871	Stop_AMBIENT_ENVIRONMENT_LOOP			\SFX\Stop_AMBIENT_ENVIRONMENT_LOOP	
 	936790198	Play_VO_EndingSoon			\VO\Play_VO_EndingSoon	
 	993002611	Set_MusicLoops_AmbientLoop			\Music Loops\Set_MusicLoops_AmbientLoop	
+	1013050432	Play_VO_testRepair_Lorna			\VO\Play_VO_testRepair_Lorna	
 	1024713720	Play_VO_SighElicitationFail2			\VO\Play_VO_SighElicitationFail2	
 	1024713723	Play_VO_SighElicitationFail1			\VO\Play_VO_SighElicitationFail1	
 	1051170748	Play_VO_QueryElicitationPass2			\VO\Play_VO_QueryElicitationPass2	
 	1088180278	Play_THEMATIC_SAVASANA_SEQUENCE			\Default Work Unit\Play_THEMATIC_SAVASANA_SEQUENCE	
+	1127462861	Play_INTROSEQ_CLOSING			\Default Work Unit\Play_INTROSEQ_CLOSING	
 	1226520867	Play_music_Duet_D_Major			\Linear Music\Play_music_Duet_D_Major	
 	1230555096	Set_MusicLoops_SitarAmbience			\Music Loops\Set_MusicLoops_SitarAmbience	
 	1252315619	Play_Inhale_Medium			\SFX\Play_Inhale_Medium	
@@ -53,7 +56,9 @@ Event	ID	Name			Wwise Object Path	Notes
 	2938179890	Stop_music_meditationSilent_E_Major_LOOP			\Linear Music\Stop_music_meditationSilent_E_Major_LOOP	
 	2944344671	Set_Switch_MusicLoops			\Music Loops\Set_Switch_MusicLoops	
 	3042067738	Stop_VO_ClosingGoodbye			\VO\Stop_VO_ClosingGoodbye	
+	3204239022	Play_VO_GuidedVocalization_Lorna			\VO\Play_VO_GuidedVocalization_Lorna	
 	3251828151	Set_MusicLoops_MysticalVision			\Music Loops\Set_MusicLoops_MysticalVision	
+	3352209947	Stop_INTROSEQ_CLOSING			\Default Work Unit\Stop_INTROSEQ_CLOSING	
 	3359246268	Play_music_meditationSilent_E_Major_LOOP			\Linear Music\Play_music_meditationSilent_E_Major_LOOP	
 	3409568304	Play_MusicLoops			\Music Loops\Play_MusicLoops	
 	3413019722	Set_MusicLoops_CelestialDreamscape			\Music Loops\Set_MusicLoops_CelestialDreamscape	
@@ -62,6 +67,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	3451051880	Play_environment_crickets			\Environment\Play_environment_crickets	
 	3484562951	Play_EXIT_MUSIC_PLAYLIST			\Default Work Unit\Play_EXIT_MUSIC_PLAYLIST	
 	3561899656	Play_EndSoon_SEQUENCE			\Default Work Unit\Play_EndSoon_SEQUENCE	
+	3617079859	Set_InteractiveMusicMode_MusicLoops			\Music Loops\Set_InteractiveMusicMode_MusicLoops	
 	3630490448	Play_AVS_Wave2			\AVS System\Play_AVS_Wave2	
 	3630490449	Play_AVS_Wave3			\AVS System\Play_AVS_Wave3	
 	3630490451	Play_AVS_Wave1			\AVS System\Play_AVS_Wave1	
@@ -247,8 +253,11 @@ Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
 	1006973361	Sine	Wwise Sine		\Actor-Mixer Hierarchy\AVS System\AVS_SineGenerators_RGB_Wave2\AVS_SineGenerators_RGB_Stereo_Wave2\AVS_SineGenerators_RGB_LEFT_Toning\GREEN\GREEN\Sine	
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	44800082	vo_testRepair03_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_testRepair03_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_TestRepair\vo_testRepair_Lorna\vo_testRepair03_Lorna\vo_testRepair03_Lorna		1295948
+	87443454	vo_test02_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_test02_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_GuidedVocalizations\VO_GuidedVocalization_Lorna\vo_test02_Lorna\vo_test02_Lorna		1244868
 	105163780	Wind - cold - short - looping	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\Wind - cold - short - looping_905F42E4.wem		\Actor-Mixer Hierarchy\SFX\New SFX Ideas\SFX_Nature_Random\Wind - cold - short - looping		2564192
 	112641813	Exhale Echo	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\BREATHWORK_SFX_120bpm_FBC78EF0.wem		\Interactive Music Hierarchy\SFX\sfx_breathinout\Exhale Echo		10608096
+	131770524	INTROSEQ_CLOSING_BEGINNING	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\INTROSEQ_CLOSING_BEGINNING_FBC78EF0.wem		\Interactive Music Hierarchy\CLOSING\INTROSEQ_CLOSING\INTROSEQ_CLOSING_BEGINNING		5160396
 	142502747	D	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\D_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\D\D		74
 	251817723	G	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\G_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\G\G		74
 	273367130	E	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\E_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\E\E		74
@@ -256,19 +265,26 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	292416456	F	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\F_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\F\F		74
 	320884047	C	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\C_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\C\C		74
 	339955301	C#Bb	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\C#Bb_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\C#Db\C#Bb		74
+	375597138	vo_testRepair02_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_testRepair02_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_TestRepair\vo_testRepair_Lorna\vo_testRepair02_Lorna\vo_testRepair02_Lorna		1951396
 	464203531	sfx_breath out	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\sfx_breath out_1ED5DAAD.wem		\Actor-Mixer Hierarchy\SFX\Ozone SFX\sfx_breath out		768096
 	466210932	sfx_breath in	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\sfx_breath in_C3F4FBB0.wem		\Actor-Mixer Hierarchy\SFX\Ozone SFX\sfx_breath in		612056
 	493065678	SO_AM_90_ambience_rain_muladhara	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\SO_AM_90_ambience_rain_muladhara_8F984C26.wem		\Actor-Mixer Hierarchy\SFX\New SFX Ideas\SFX_Nature_Random\SO_AM_90_ambience_rain_muladhara		3387488
 	499041883	Exhale Echo	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\BREATHWORK_SFX_120bpm_BD69EC6A.wem		\Interactive Music Hierarchy\SFX\Breathwork Cycle_12s\Breathwork2\Exhale Echo		11763808
 	521907833	A#Bb	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\A#Bb_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\A#Bb\A#Bb		74
 	525152423	End Interactive SFX	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\GIO_HEAL_bowls_wide_29FB70CC.wem		\Actor-Mixer Hierarchy\SFX\Extra Samples\End Interactive SFX		7414520
+	545003294	vo_test04_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_test04_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_GuidedVocalizations\VO_GuidedVocalization_Lorna\vo_test04_Lorna\vo_test04_Lorna		1010724
 	650293573	sfx_breath in	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\sfx_breath in_FBC78EF0.wem		\Interactive Music Hierarchy\Voice Elicitations\VOICE ELICITATION 2\sfx_breath in		612056
+	656755658	INTROSEQ_CLOSING_ENDING	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\INTROSEQ_CLOSING_ENDING_FBC78EF0.wem		\Interactive Music Hierarchy\CLOSING\INTROSEQ_CLOSING\INTROSEQ_CLOSING_ENDING		5018096
 	657858480	D#Eb	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\D#Eb_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\D#Eb\D#Eb		74
+	681771433	vo_test03_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_test03_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_GuidedVocalizations\VO_GuidedVocalization_Lorna\vo_test03_Lorna\vo_test03_Lorna		702552
+	799976494	vo_test01_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_test01_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_GuidedVocalizations\VO_GuidedVocalization_Lorna\vo_test01_Lorna\vo_test01_Lorna		570828
 	928485249	OceanWavesSlowSurf_BWU_685	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\OceanWavesSlowSurf_BWU.685_4DD21BDA.wem		\Actor-Mixer Hierarchy\SFX\New SFX Ideas\SFX_Nature_Random\OceanWavesSlowSurf_BWU_685		3659872
 	929296902	A	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\A_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\A\A		74
 	948390285	SO_AM_97_ambience_frog_storm_filtered_ajna_Fmaj	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\SO_AM_97_ambience_frog_storm_filtered_ajna_Fmaj_E0F51DE2.wem		\Actor-Mixer Hierarchy\SFX\New SFX Ideas\SFX_Nature_Random\SO_AM_97_ambience_frog_storm_filtered_ajna_Fmaj		865416
 	977341665	sfx_breath out	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\sfx_breath out_FBC78EF0.wem		\Interactive Music Hierarchy\Voice Elicitations\VOICE ELICITATION 2\sfx_breath out		768096
 	987362858	SO_AM_80_ambience_birds_creek_ashby	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\SO_AM_80_ambience_birds_creek_ashby_94F99FD3.wem		\Actor-Mixer Hierarchy\SFX\New SFX Ideas\SFX_Nature_Random\SO_AM_80_ambience_birds_creek_ashby		2490464
+	1037257987	vo_testRepair01_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_testRepair01_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_TestRepair\vo_testRepair_Lorna\vo_testRepair01_Lorna\vo_testRepair01_Lorna		5828740
+	1047547652	vo_testRepair_Succeed_Lorna	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\vo_testRepair_Succeed_Lorna_FBC78EF0.wem		\Interactive Music Hierarchy\VO_TestRepair\vo_testRepair_succeed_Lorna\vo_testRepair_Succeed_Lorna		650188
 	1056289911	G#Ab	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\G#Ab_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\G#Ab\G#Ab		74
 	1071905058	F#Gb	Y:\Documents\GitHub\SoundSelfUnityMacGame\SoundSelfUnityMacGame_WwiseProject\.cache\Windows\SFX\F#Gb_E3FF52BF.wem		\Interactive Music Hierarchy\Bass Synthesizer\Bass Synth Pitch Switch\F#Gb\F#Gb		74
 

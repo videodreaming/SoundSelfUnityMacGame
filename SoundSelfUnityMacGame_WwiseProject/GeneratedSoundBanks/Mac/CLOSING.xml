@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Mac" BasePlatform="Mac" SchemaVersion="16" SoundBankVersion="150">
 	<SoundBanks>
-		<SoundBank Id="2930224074" Type="User" Language="SFX" Hash="{6BDB3C19-5E5A-2117-980F-FC8D24F5D496}">
+		<SoundBank Id="2930224074" Type="User" Language="SFX" Hash="{38EE90FE-FCA7-F162-881D-8D138349B68B}">
 			<ShortName>CLOSING</ShortName>
 			<Path>CLOSING.bnk</Path>
 			<Media>
@@ -40,6 +40,10 @@
 					<Path>Media/39430341.wem</Path>
 					<CachePath>SFX/vo_elicitQuery_closing_818F3B66.wem</CachePath>
 				</File>
+				<File Id="44800082" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair03_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair03_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="54482482" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>vo_test17tone.wav</ShortName>
 					<Path>Media/54482482.wem</Path>
@@ -55,6 +59,10 @@
 					<Path>Media/80906255.wem</Path>
 					<CachePath>SFX/vo_thematicSavasana_surrender_FBC78EF0.wem</CachePath>
 				</File>
+				<File Id="87443454" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test02_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test02_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="105163780" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Wind - cold - short - looping.wav</ShortName>
 					<CachePath>SFX/Wind - cold - short - looping_905F42E4.wem</CachePath>
@@ -62,6 +70,10 @@
 				<File Id="112641813" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>BREATHWORK_SFX_120bpm.wav</ShortName>
 					<CachePath>SFX/BREATHWORK_SFX_120bpm_FBC78EF0.wem</CachePath>
+				</File>
+				<File Id="131770524" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>INTROSEQ_CLOSING_BEGINNING.wav</ShortName>
+					<CachePath>SFX/INTROSEQ_CLOSING_BEGINNING_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="141708242" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>vo_thankYou.wav</ShortName>
@@ -201,6 +213,10 @@
 					<Path>Media/369988848.wem</Path>
 					<CachePath>SFX/vo_elicitQueryFail_opening1_818F3B66.wem</CachePath>
 				</File>
+				<File Id="375597138" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair02_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair02_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="425147260" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>vo_thematicSavasana_fireflies.wav</ShortName>
 					<Path>Media/425147260.wem</Path>
@@ -265,6 +281,10 @@
 					<Path>Media/543585764.wem</Path>
 					<CachePath>SFX/vo_elicitSigh_closing_FBC78EF0.wem</CachePath>
 				</File>
+				<File Id="545003294" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test04_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test04_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="570701755" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>environment_anyQueryRepeat1.wav</ShortName>
 					<Path>Media/570701755.wem</Path>
@@ -319,6 +339,10 @@
 					<Path>Media/655141054.wem</Path>
 					<CachePath>SFX/vo_thematicSavasana_short_818F3B66.wem</CachePath>
 				</File>
+				<File Id="656755658" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>INTROSEQ_CLOSING_ENDING.wav</ShortName>
+					<CachePath>SFX/INTROSEQ_CLOSING_ENDING_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="657858480" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>D#Eb.mid</ShortName>
 					<CachePath>SFX/D#Eb_E3FF52BF.wem</CachePath>
@@ -342,6 +366,10 @@
 					<ShortName>vo_thematicSavasana_surrender.wav</ShortName>
 					<Path>Media/671858453.wem</Path>
 					<CachePath>SFX/vo_thematicSavasana_surrender_818F3B66.wem</CachePath>
+				</File>
+				<File Id="681771433" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test03_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test03_Lorna_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="719008266" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>vo_elicitQueryFail_any3.wav</ShortName>
@@ -387,6 +415,10 @@
 					<ShortName>Sitar Ambience_VOX_FX.wav</ShortName>
 					<Path>Media/799748149.wem</Path>
 					<CachePath>SFX/Sitar Ambience_VOX_FX_FBC78EF0.wem</CachePath>
+				</File>
+				<File Id="799976494" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test01_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test01_Lorna_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="838651350" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>vo_elicitSighFail_any.wav</ShortName>
@@ -472,6 +504,14 @@
 					<ShortName>vo_elicitQueryFail_any1.wav</ShortName>
 					<Path>Media/1028451859.wem</Path>
 					<CachePath>SFX/vo_elicitQueryFail_any1_818F3B66.wem</CachePath>
+				</File>
+				<File Id="1037257987" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair01_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair01_Lorna_FBC78EF0.wem</CachePath>
+				</File>
+				<File Id="1047547652" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair_Succeed_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair_Succeed_Lorna_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="1050281884" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>music_meditationSilent_E Major.wav</ShortName>
@@ -809,6 +849,12 @@
 							<PluginRef Id="3164629247"/>
 						</ShareSets>
 					</PluginRefs>
+				</Event>
+				<Event Id="1127462861" Name="Play_INTROSEQ_CLOSING">
+					<MediaRefs>
+						<MediaRef Id="131770524"/>
+						<MediaRef Id="656755658"/>
+					</MediaRefs>
 				</Event>
 				<Event Id="1226520867" Name="Play_music_Duet_D_Major">
 					<MediaRefs>
@@ -1676,6 +1722,14 @@
 						<MediaRef Id="1059101541"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="3204239022" Name="Play_VO_GuidedVocalization_Lorna">
+					<MediaRefs>
+						<MediaRef Id="87443454"/>
+						<MediaRef Id="545003294"/>
+						<MediaRef Id="681771433"/>
+						<MediaRef Id="799976494"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="3707193523" Name="Play_VO_GuidedVocalizationLite">
 					<MediaRefs>
 						<MediaRef Id="37972462"/>
@@ -1729,6 +1783,18 @@
 				<Event Id="1024713720" Name="Play_VO_SighElicitationFail2">
 					<MediaRefs>
 						<MediaRef Id="838651350"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="1013050432" Name="Play_VO_testRepair_Lorna">
+					<MediaRefs>
+						<MediaRef Id="44800082"/>
+						<MediaRef Id="375597138"/>
+						<MediaRef Id="1037257987"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="532150365" Name="Play_VO_testRepair_succeed_Lorna">
+					<MediaRefs>
+						<MediaRef Id="1047547652"/>
 					</MediaRefs>
 				</Event>
 				<Event Id="247426471" Name="Play_VO_ThematicSavasana">
@@ -1815,6 +1881,11 @@
 						<ActionPostEventEntry Id="236202206" Name="Mute_SILENTMEDITATION_MUSIC"/>
 					</ActionPostEvent>
 				</Event>
+				<Event Id="3617079859" Name="Set_InteractiveMusicMode_MusicLoops">
+					<ActionSetSwitch>
+						<ActionSetSwitchEntry GroupId="3282688384" Id="3375574707" Name="MusicLoops"/>
+					</ActionSetSwitch>
+				</Event>
 				<Event Id="993002611" Name="Set_MusicLoops_AmbientLoop">
 					<ActionSetSwitch>
 						<ActionSetSwitchEntry GroupId="3861178606" Id="3018331789" Name="AmbientLoop"/>
@@ -1900,6 +1971,7 @@
 				<Event Id="333136496" Name="Stop_environment_wind"/>
 				<Event Id="237216068" Name="Stop_Inhales"/>
 				<Event Id="114893642" Name="Stop_InteractiveMusicSystem"/>
+				<Event Id="3352209947" Name="Stop_INTROSEQ_CLOSING"/>
 				<Event Id="2938179890" Name="Stop_music_meditationSilent_E_Major_LOOP">
 					<MediaRefs>
 						<MediaRef Id="1050281884"/>
@@ -2107,5 +2179,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{A0EDCEEE-DA5F-9AED-7CC6-78395FA50331}</FileHash>
+	<FileHash>{D86B880D-6C8D-06C9-E4BE-7B5753783E56}</FileHash>
 </SoundBanksInfo>

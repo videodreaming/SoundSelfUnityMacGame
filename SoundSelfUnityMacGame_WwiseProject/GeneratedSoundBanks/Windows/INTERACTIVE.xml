@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="150">
 	<SoundBanks>
-		<SoundBank Id="3481447043" Type="User" Language="SFX" Hash="{49C4E1E6-AF82-12CE-F318-FEC8DB0BDF9A}">
+		<SoundBank Id="3481447043" Type="User" Language="SFX" Hash="{08B2350B-4FF8-6D53-9AAE-FC278B8F2653}">
 			<ShortName>INTERACTIVE</ShortName>
 			<Path>INTERACTIVE.bnk</Path>
 			<Media>
@@ -49,6 +49,10 @@
 					<ShortName>harmony_[B]_toning_sono flore.wav</ShortName>
 					<CachePath>SFX/harmony_[B]_toning_sono flore_E536C325.wem</CachePath>
 				</File>
+				<File Id="44800082" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair03_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair03_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="45788262" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>harmony_[B]_toning_shadow.wav</ShortName>
 					<CachePath>SFX/harmony_[B]_toning_shadow_A4D59FD2.wem</CachePath>
@@ -75,6 +79,10 @@
 				<File Id="81514641" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>harmony_[B]_toning_gentle.wav</ShortName>
 					<CachePath>SFX/harmony_[B]_toning_gentle_67F3CACA.wem</CachePath>
+				</File>
+				<File Id="87443454" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test02_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test02_Lorna_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="91575132" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>fundamental_[G]_silent_sono flore.wav</ShortName>
@@ -127,6 +135,10 @@
 					<ShortName>fundamental_[B]_silent_gentle.wav</ShortName>
 					<Path>Media/130835513.wem</Path>
 					<CachePath>SFX/fundamental_[B]_silent_gentle_11A93380.wem</CachePath>
+				</File>
+				<File Id="131770524" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>INTROSEQ_CLOSING_BEGINNING.wav</ShortName>
+					<CachePath>SFX/INTROSEQ_CLOSING_BEGINNING_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="135122032" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>NewEnding_Sub.wav</ShortName>
@@ -379,6 +391,10 @@
 					<Path>Media/370838361.wem</Path>
 					<CachePath>SFX/vo_test20tone_FBC78EF0.wem</CachePath>
 				</File>
+				<File Id="375597138" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair02_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair02_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="375667203" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>vo_test03hum.wav</ShortName>
 					<Path>Media/375667203.wem</Path>
@@ -518,6 +534,10 @@
 					<Path>Media/544785390.wem</Path>
 					<CachePath>SFX/fundamental_[E]_toning_sono flore_1FFE05B7.wem</CachePath>
 				</File>
+				<File Id="545003294" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test04_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test04_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="547494964" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>harmony_[F]_toning_gentle.wav</ShortName>
 					<CachePath>SFX/harmony_[F]_toning_gentle_D0AAC35D.wem</CachePath>
@@ -613,6 +633,10 @@
 					<ShortName>Linear Hums Ahhs.wav</ShortName>
 					<CachePath>SFX/Linear Hums Ahhs_FBC78EF0.wem</CachePath>
 				</File>
+				<File Id="656755658" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>INTROSEQ_CLOSING_ENDING.wav</ShortName>
+					<CachePath>SFX/INTROSEQ_CLOSING_ENDING_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="657858480" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>D#Eb.mid</ShortName>
 					<CachePath>SFX/D#Eb_E3FF52BF.wem</CachePath>
@@ -634,6 +658,10 @@
 					<ShortName>harmony_[B]_silent_sono flore.wav</ShortName>
 					<Path>Media/672564742.wem</Path>
 					<CachePath>SFX/harmony_[B]_silent_sono flore_FBC78EF0.wem</CachePath>
+				</File>
+				<File Id="681771433" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test03_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test03_Lorna_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="682265836" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>fundamental_[E]_silent_gentle.wav</ShortName>
@@ -743,6 +771,10 @@
 					<ShortName>Sitar Ambience_VOX_FX.wav</ShortName>
 					<Path>Media/799748149.wem</Path>
 					<CachePath>SFX/Sitar Ambience_VOX_FX_FBC78EF0.wem</CachePath>
+				</File>
+				<File Id="799976494" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_test01_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_test01_Lorna_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="804210538" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>harmony_[G]_toning_shadow.wav</ShortName>
@@ -913,6 +945,10 @@
 					<ShortName>harmony_[D]_toning_gentle.wav</ShortName>
 					<CachePath>SFX/harmony_[D]_toning_gentle_44F2D337.wem</CachePath>
 				</File>
+				<File Id="1037257987" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair01_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair01_Lorna_FBC78EF0.wem</CachePath>
+				</File>
 				<File Id="1045990553" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>harmony_[D]_toning_sono flore.wav</ShortName>
 					<CachePath>SFX/harmony_[D]_toning_sono flore_E901E3B5.wem</CachePath>
@@ -920,6 +956,10 @@
 				<File Id="1046552367" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>PLX_ALFTT_impact_bull.wav</ShortName>
 					<CachePath>SFX/PLX_ALFTT_impact_bull_818F3B66.wem</CachePath>
+				</File>
+				<File Id="1047547652" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>vo_testRepair_Succeed_Lorna.wav</ShortName>
+					<CachePath>SFX/vo_testRepair_Succeed_Lorna_FBC78EF0.wem</CachePath>
 				</File>
 				<File Id="1050281884" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>music_meditationSilent_E Major.wav</ShortName>
@@ -1216,6 +1256,12 @@
 							<PluginRef Id="3164629247"/>
 						</ShareSets>
 					</PluginRefs>
+				</Event>
+				<Event Id="1127462861" Name="Play_INTROSEQ_CLOSING">
+					<MediaRefs>
+						<MediaRef Id="131770524"/>
+						<MediaRef Id="656755658"/>
+					</MediaRefs>
 				</Event>
 				<Event Id="3409568304" Name="Play_MusicLoops">
 					<AuxBusRefs>
@@ -4655,6 +4701,14 @@
 						</SwitchContainer>
 					</SwitchContainers>
 				</Event>
+				<Event Id="3204239022" Name="Play_VO_GuidedVocalization_Lorna">
+					<MediaRefs>
+						<MediaRef Id="87443454"/>
+						<MediaRef Id="545003294"/>
+						<MediaRef Id="681771433"/>
+						<MediaRef Id="799976494"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="4057363449" Name="Play_VO_GuidedVocalizationAdvanced">
 					<MediaRefs>
 						<MediaRef Id="37972462"/>
@@ -4780,6 +4834,13 @@
 						<MediaRef Id="560883928"/>
 					</MediaRefs>
 				</Event>
+				<Event Id="1013050432" Name="Play_VO_testRepair_Lorna">
+					<MediaRefs>
+						<MediaRef Id="44800082"/>
+						<MediaRef Id="375597138"/>
+						<MediaRef Id="1037257987"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="3359759171" Name="Play_VO_testRepair_Ohh">
 					<MediaRefs>
 						<MediaRef Id="978729283"/>
@@ -4789,6 +4850,16 @@
 					<MediaRefs>
 						<MediaRef Id="75378886"/>
 					</MediaRefs>
+				</Event>
+				<Event Id="532150365" Name="Play_VO_testRepair_succeed_Lorna">
+					<MediaRefs>
+						<MediaRef Id="1047547652"/>
+					</MediaRefs>
+				</Event>
+				<Event Id="3617079859" Name="Set_InteractiveMusicMode_MusicLoops">
+					<ActionSetSwitch>
+						<ActionSetSwitchEntry GroupId="3282688384" Id="3375574707" Name="MusicLoops"/>
+					</ActionSetSwitch>
 				</Event>
 				<Event Id="993002611" Name="Set_MusicLoops_AmbientLoop">
 					<ActionSetSwitch>
@@ -4873,6 +4944,7 @@
 				<Event Id="2452192253" Name="Stop_BinauralGenerator"/>
 				<Event Id="237216068" Name="Stop_Inhales"/>
 				<Event Id="114893642" Name="Stop_InteractiveMusicSystem"/>
+				<Event Id="3352209947" Name="Stop_INTROSEQ_CLOSING"/>
 				<Event Id="1761697258" Name="Stop_MusicLoops"/>
 				<Event Id="825137487" Name="Stop_MusicPlaylist"/>
 				<Event Id="4041051749" Name="Stop_sfx_breathworkcycle"/>
@@ -5051,5 +5123,5 @@
 			</SwitchGroups>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{51CD6ECF-B531-8260-8C8B-3013B1090767}</FileHash>
+	<FileHash>{2B7D71C4-445B-5C2F-CBA2-B98C3A3B5E76}</FileHash>
 </SoundBanksInfo>

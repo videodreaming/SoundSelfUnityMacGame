@@ -55,6 +55,31 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_LinearMusic_Switch" ID="{E9583641-A38E-4416-A297-0CA49B0FF24D}">
+					<ChildrenList>
+						<Action Name="" ID="{32D1E9B2-EA9D-4E02-84B0-02BA26C38307}" ShortID="523835959">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="LinearMusic_Switch" ID="{49FABB18-683D-46DC-B846-C051B49957B0}" WorkUnitID="{02BF27A8-FC4E-45F2-8284-E11A2380C74B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Set_Switch_LinearMusic_OpeningOrientation" ID="{442ED901-DB23-4B4F-92E9-C3560FEF6883}">
+					<ChildrenList>
+						<Action Name="" ID="{A2CCA0B2-7C47-43A1-BAED-EF38C9700295}" ShortID="225651691">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="23"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="OpeningOrientation_3m" ID="{716B8E46-FE27-4D82-9697-D2771948A8CA}" WorkUnitID="{F6FD5945-56C4-49F5-9939-33AB507A3928}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

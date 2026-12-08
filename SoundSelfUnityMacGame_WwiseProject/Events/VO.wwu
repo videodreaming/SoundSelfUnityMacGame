@@ -358,6 +358,39 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_VO_GuidedVocalization_Lorna" ID="{5A22617B-02E4-4A82-B3D9-4CAA8CFC2C10}">
+					<ChildrenList>
+						<Action Name="" ID="{FB35A003-D4D1-4FCB-99BC-5D5FB321E72B}" ShortID="647072022">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="VO_GuidedVocalization_Lorna" ID="{46C4C4E7-236E-47A2-B0B2-8D99556C942C}" WorkUnitID="{37780A33-A843-4BA3-A852-872D09949C2D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_VO_testRepair_Lorna" ID="{4C4EBFE0-0453-4285-B0A9-361281B516BA}">
+					<ChildrenList>
+						<Action Name="" ID="{67D82F9A-009C-4D46-9713-00783483DAEA}" ShortID="844046938">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="vo_testRepair_Lorna" ID="{4F419A7A-8F6E-4713-AC92-62BF6FB25F4D}" WorkUnitID="{F3A61519-F564-4ED1-B60D-3F30CAA67F32}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_VO_testRepair_succeed_Lorna" ID="{B5759A4A-15BF-47C8-A7F7-000ABA1F7006}">
+					<ChildrenList>
+						<Action Name="" ID="{3ABB56A8-A5E9-4EB3-90FD-EE3B9A2978A9}" ShortID="910365631">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="vo_testRepair_succeed_Lorna" ID="{89D475DA-9693-414E-B846-3019071E4118}" WorkUnitID="{F3A61519-F564-4ED1-B60D-3F30CAA67F32}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

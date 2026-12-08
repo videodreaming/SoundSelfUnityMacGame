@@ -4020,7 +4020,7 @@
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-11</Value>
+										<Value>-10</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -4184,7 +4184,7 @@
 															<Local>
 																<MusicEventCue Name="" ID="{C810C8E9-5DA5-41EC-ACD8-C485FB62C018}" ShortID="314611684">
 																	<PropertyList>
-																		<Property Name="PlayAt" Type="Real64" Value="807070.310645671"/>
+																		<Property Name="PlayAt" Type="Real64" Value="813710.409263907"/>
 																	</PropertyList>
 																	<ReferenceList>
 																		<Reference Name="PostEventTarget">
@@ -4198,7 +4198,7 @@
 															<Local>
 																<MusicEventCue Name="" ID="{56935545-DC72-4DD1-A627-9EE63B996537}" ShortID="72254907">
 																	<PropertyList>
-																		<Property Name="PlayAt" Type="Real64" Value="803152.073977842"/>
+																		<Property Name="PlayAt" Type="Real64" Value="808000"/>
 																	</PropertyList>
 																	<ReferenceList>
 																		<Reference Name="PostEventTarget">
@@ -4440,7 +4440,7 @@
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-12</Value>
+										<Value>-10</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -4938,7 +4938,7 @@
 								<Property Name="OverrideOutput" Type="bool" Value="True"/>
 								<Property Name="Volume" Type="Real64">
 									<ValueList>
-										<Value>-12</Value>
+										<Value>-11</Value>
 									</ValueList>
 								</Property>
 							</PropertyList>
@@ -5581,6 +5581,473 @@
 										<PropertyList>
 											<Property Name="CueType" Type="int16" Value="2"/>
 											<Property Name="TimeMs" Type="Real64" Value="587590.951492537"/>
+										</PropertyList>
+									</MusicCue>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</MusicSegment>
+				<MusicSegment Name="INTROSEQ_CLOSING" ID="{18BE7E67-AE56-4D4A-A4C3-521A8CE509BA}" ShortID="137235548">
+					<PropertyList>
+						<Property Name="EndPosition" Type="Real64" Value="108765.217565702"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0EA5337C-1FF6-4D4D-B49A-BA33501FCAEF}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{0C193EDD-4DFB-4916-9F59-3FC858E3694D}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicTrack Name="INTROSEQ_CLOSING_BEGINNING" ID="{F327FD96-9C4A-4AAA-9EB8-29DD3DBC8CAC}" ShortID="133035442">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{0C193EDD-4DFB-4916-9F59-3FC858E3694D}"/>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{5CD2D2E4-A07A-4310-8788-E884B716BFCA}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="INTROSEQ_CLOSING_BEGINNING" ID="{0A3ADEC3-5C93-4971-A944-78BC22329E28}">
+									<Language>SFX</Language>
+									<AudioFile>INTROSEQ_CLOSING_BEGINNING.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="131770524"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Sequences">
+									<Reference>
+										<Local>
+											<MusicTrackSequence Name="" ID="{3CF79EAA-B6A0-4BB2-99FB-820983DD63F8}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<Reference>
+															<Local>
+																<MusicClip Name="INTROSEQ_CLOSING_BEGINNING" ID="{8DCCB6F6-D87D-46D4-ADFC-7C8B211BA6CA}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="8387.94636037375"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																		<Property Name="PlayAt" Type="Real64" Value="6185.25862384266"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="INTROSEQ_CLOSING_BEGINNING" ID="{0A3ADEC3-5C93-4971-A944-78BC22329E28}"/>
+																	<PropertyCurveList>
+																		<PropertyCurve PropertyName="Highpass">
+																			<Curve Name="" ID="{B89F5A1C-15CC-4E29-9E21-30545B50A330}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="1"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>0</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>8.38795</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																		<PropertyCurve PropertyName="Lowpass">
+																			<Curve Name="" ID="{BC679986-4B4C-46BA-B2ED-1518631FFE22}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="1"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>0</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>8.38795</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																		<PropertyCurve PropertyName="Volume">
+																			<Curve Name="" ID="{9F17B4C9-6F8E-425E-BD70-9EDC616DA696}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="3"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>0</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>8.38795</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																	</PropertyCurveList>
+																</MusicClip>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicClip Name="INTROSEQ_CLOSING_BEGINNING" ID="{E03FDA29-235B-4BE9-B262-D4CFEDCBDA96}">
+																	<PropertyList>
+																		<Property Name="BeginTrimOffset" Type="Real64" Value="8387.94636037375"/>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="15989.837923226"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																		<Property Name="PlayAt" Type="Real64" Value="14243.9345353708"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="INTROSEQ_CLOSING_BEGINNING" ID="{0A3ADEC3-5C93-4971-A944-78BC22329E28}"/>
+																	<PropertyCurveList>
+																		<PropertyCurve PropertyName="Highpass">
+																			<Curve Name="" ID="{827AC264-57F6-47BA-A68A-205B5C0EDFE7}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="1"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>8.38794636037375</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>15.98984</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																		<PropertyCurve PropertyName="Lowpass">
+																			<Curve Name="" ID="{83567545-9FED-4A6E-ACCF-AA9053FC714B}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="1"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>8.38794636037375</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>15.98984</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																		<PropertyCurve PropertyName="Volume">
+																			<Curve Name="" ID="{CEC1BB79-2AE1-4333-BA57-F36C0E77A76C}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="3"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>8.38794636037375</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>15.98984</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																	</PropertyCurveList>
+																</MusicClip>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicEventCue Name="" ID="{1E696A29-E9A2-4301-A377-F5762370E722}" ShortID="93880637">
+																	<PropertyList>
+																		<Property Name="PlayAt" Type="Real64" Value="64000"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="PostEventTarget">
+																			<ObjectRef Name="Set_MusicLoops_CosmicAir" ID="{8BDA321F-C939-4656-9A00-432193DF87A8}" WorkUnitID="{3353BB75-D5EF-44EF-A600-B06130E39B37}"/>
+																		</Reference>
+																	</ReferenceList>
+																</MusicEventCue>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicClip Name="INTROSEQ_CLOSING_BEGINNING" ID="{520A414C-BEE6-426A-B04C-B8F71FEFC22C}">
+																	<PropertyList>
+																		<Property Name="BeginTrimOffset" Type="Real64" Value="15989.837923226"/>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="23649.6256300323"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																		<Property Name="PlayAt" Type="Real64" Value="20010.162076774"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="INTROSEQ_CLOSING_BEGINNING" ID="{0A3ADEC3-5C93-4971-A944-78BC22329E28}"/>
+																	<PropertyCurveList>
+																		<PropertyCurve PropertyName="Highpass">
+																			<Curve Name="" ID="{5497E2A1-429A-4A4A-ADE5-395226BC93A4}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="1"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>15.989837923226</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>23.64963</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																		<PropertyCurve PropertyName="Lowpass">
+																			<Curve Name="" ID="{86DA590A-B2B8-4B0F-96EF-29F41B47B1B8}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="1"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>15.989837923226</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>23.64963</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																		<PropertyCurve PropertyName="Volume">
+																			<Curve Name="" ID="{D7C9268C-FB49-45C1-B368-CF04ADEA7C44}">
+																				<PropertyList>
+																					<Property Name="Flags" Type="int32" Value="3"/>
+																				</PropertyList>
+																				<PointList>
+																					<Point>
+																						<XPos>15.989837923226</XPos>
+																						<YPos>0</YPos>
+																						<Flags>5</Flags>
+																					</Point>
+																					<Point>
+																						<XPos>23.64963</XPos>
+																						<YPos>0</YPos>
+																						<Flags>37</Flags>
+																					</Point>
+																				</PointList>
+																			</Curve>
+																		</PropertyCurve>
+																	</PropertyCurveList>
+																</MusicClip>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicClip Name="INTROSEQ_CLOSING_BEGINNING" ID="{A16378C4-41D4-4706-A05E-515A1525E533}">
+																	<PropertyList>
+																		<Property Name="BeginTrimOffset" Type="Real64" Value="23649.6256300323"/>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="26876.5625"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																		<Property Name="PlayAt" Type="Real64" Value="21700.631213939"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="INTROSEQ_CLOSING_BEGINNING" ID="{0A3ADEC3-5C93-4971-A944-78BC22329E28}"/>
+																</MusicClip>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicEventCue Name="" ID="{0FD5194B-4619-4B81-BEE8-E42776687AE7}" ShortID="617281915">
+																	<ReferenceList>
+																		<Reference Name="PostEventTarget">
+																			<ObjectRef Name="Play_MusicLoops" ID="{6908C4E3-6D0E-4B26-87FA-E01A43EAB94C}" WorkUnitID="{3353BB75-D5EF-44EF-A600-B06130E39B37}"/>
+																		</Reference>
+																	</ReferenceList>
+																</MusicEventCue>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicEventCue Name="" ID="{32939357-71B3-4F23-995D-2609410C542F}" ShortID="131616999">
+																	<ReferenceList>
+																		<Reference Name="PostEventTarget">
+																			<ObjectRef Name="Set_MusicLoops_CelestialDreamscape" ID="{A78909AB-20E5-4251-AEBD-77AC6ED67F9C}" WorkUnitID="{3353BB75-D5EF-44EF-A600-B06130E39B37}"/>
+																		</Reference>
+																	</ReferenceList>
+																</MusicEventCue>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicEventCue Name="" ID="{EC286743-3A11-44A9-9C70-6CC3F52B8FA9}" ShortID="254683870">
+																	<PropertyList>
+																		<Property Name="PlayAt" Type="Real64" Value="50308.3672206452"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="PostEventTarget">
+																			<ObjectRef Name="Set_MusicLoops_Environment" ID="{40A72927-1F5A-4A4C-9136-E2198E2653CD}" WorkUnitID="{3353BB75-D5EF-44EF-A600-B06130E39B37}"/>
+																		</Reference>
+																	</ReferenceList>
+																</MusicEventCue>
+															</Local>
+														</Reference>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicTrack>
+						<MusicTrack Name="INTROSEQ_CLOSING_ENDING" ID="{CA46D9EF-BC46-479C-8E06-7B3FCFB90E3E}" ShortID="805505896">
+							<ReferenceList>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{0C193EDD-4DFB-4916-9F59-3FC858E3694D}"/>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{1CC5E423-8E76-4D1D-BB91-C345DE5C6012}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="INTROSEQ_CLOSING_ENDING" ID="{D06CED1C-E939-443D-99EF-8020D7C87048}">
+									<Language>SFX</Language>
+									<AudioFile>INTROSEQ_CLOSING_ENDING.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="656755658"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Sequences">
+									<Reference>
+										<Local>
+											<MusicTrackSequence Name="" ID="{99ADB230-2FCE-4C72-9EB6-32186F10CF01}">
+												<ObjectLists>
+													<ObjectList Name="Clips">
+														<Reference>
+															<Local>
+																<MusicClip Name="INTROSEQ_CLOSING_ENDING" ID="{532294F3-B425-4809-9A13-AFE7B2117004}">
+																	<PropertyList>
+																		<Property Name="EndTrimOffset" Type="Real64" Value="26135.4166666667"/>
+																		<Property Name="FadeInMode" Type="int16" Value="0"/>
+																		<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																		<Property Name="PlayAt" Type="Real64" Value="61264.9023380239"/>
+																	</PropertyList>
+																	<AudioSourceRef Name="INTROSEQ_CLOSING_ENDING" ID="{D06CED1C-E939-443D-99EF-8020D7C87048}"/>
+																</MusicClip>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicEventCue Name="" ID="{1D7710DF-0E08-42F7-8B04-2CDF88EDE67D}" ShortID="363462313">
+																	<ReferenceList>
+																		<Reference Name="PostEventTarget">
+																			<ObjectRef Name="Set_InteractiveMusicMode_MusicLoops" ID="{2BDF4242-444C-444A-BE6B-B8266FC2CB9C}" WorkUnitID="{3353BB75-D5EF-44EF-A600-B06130E39B37}"/>
+																		</Reference>
+																	</ReferenceList>
+																</MusicEventCue>
+															</Local>
+														</Reference>
+														<Reference>
+															<Local>
+																<MusicEventCue Name="" ID="{65DD4DF1-690C-424C-BB37-F68239D2E2AE}" ShortID="793118427">
+																	<ReferenceList>
+																		<Reference Name="PostEventTarget">
+																			<ObjectRef Name="Set_Switch_MusicLoops" ID="{1A13EC81-4F40-4F77-83F3-461E073BE4BB}" WorkUnitID="{3353BB75-D5EF-44EF-A600-B06130E39B37}"/>
+																		</Reference>
+																	</ReferenceList>
+																</MusicEventCue>
+															</Local>
+														</Reference>
+													</ObjectList>
+												</ObjectLists>
+											</MusicTrackSequence>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</MusicTrack>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Cues">
+							<Reference>
+								<Local>
+									<MusicCue Name="Entry Cue" ID="{19373A88-D5FD-4AC9-B2FF-1FAE61E0DB63}"/>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MusicCue Name="Exit Cue" ID="{0BF12C32-1998-4D15-BBB0-65887379D6EA}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="1"/>
+											<Property Name="TimeMs" Type="Real64" Value="90000"/>
+										</PropertyList>
+									</MusicCue>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MusicCue Name="Cue_ClosingGoodbye_End" ID="{73021E90-678B-406B-958F-33A0CF240A1C}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="2"/>
+											<Property Name="TimeMs" Type="Real64" Value="90000"/>
+										</PropertyList>
+									</MusicCue>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MusicCue Name="Cue_Stop_Interactive" ID="{439420E7-FC8B-4F18-B26F-11DAED7AE0DF}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="2"/>
+										</PropertyList>
+									</MusicCue>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MusicCue Name="Cue_Microphone_OFF" ID="{F323542D-BD57-42C4-9917-8E2D9B667A48}">
+										<PropertyList>
+											<Property Name="CueType" Type="int16" Value="2"/>
+											<Property Name="TimeMs" Type="Real64" Value="12000"/>
 										</PropertyList>
 									</MusicCue>
 								</Local>
